@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/giber76/outage-alert-bot-793ef318/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
 [![reward](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/giber76/outage-alert-bot-793ef318/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
 
-A program that writes one 47-character three-word production outage alert with a parenthetical reason to `/output/entry.txt`.
+A program that writes one three-word production outage alert with a parenthetical reason to `/output/entry.txt`: the database is on fire and the replica brought marshmallows.
 
 ## Run it
 

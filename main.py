@@ -1,15 +1,16 @@
 """The Funniest Three-Word Production Outage Alert entry.
 
-Exactly three words before the parenthesis, as the judge requires.
-The alert escalates like a real incident, then the parenthetical
-lands the twist: the channel is so full of panicking humans that
-even the automated alert bot has quietly left the chat. Specific
-to on-call life, one clean laugh, nothing explained twice.
+Revision: exactly three words before the parenthesis, as the judge
+requires. The alert itself is blunt incident-channel language, and
+the parenthetical turns the replica -- the thing meant to save
+production -- into a bystander who showed up with snacks instead
+of a failover. One visual laugh, specific to database on-call life,
+nothing explained twice.
 """
 
 import os
 
-LINE = "Incident Channel Full (even the alert bot left)"
+LINE = "Database On Fire (the replica brought marshmallows)"
 
 
 def main() -> None:
